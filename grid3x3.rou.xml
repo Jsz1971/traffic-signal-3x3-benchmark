@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <!-- Vehicle type definitions -->
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5"
+           length="5.0" maxSpeed="13.89" guiShape="passenger"/>
+    <vType id="bus" accel="1.5" decel="3.0" sigma="0.3"
+           length="12.0" maxSpeed="10.0" guiShape="bus"/>
+
+    <!-- Main route definitions -->
+    <!-- North-south through routes -->
+    <route id="route_ns_0" edges="edge_extn0_n00 edge_n00_n10 edge_n10_n20 edge_n20_exts0"/>
+    <route id="route_sn_0" edges="edge_exts0_n20 edge_n20_n10 edge_n10_n00 edge_n00_extn0"/>
+    <route id="route_ns_1" edges="edge_extn1_n01 edge_n01_n11 edge_n11_n21 edge_n21_exts1"/>
+    <route id="route_sn_1" edges="edge_exts1_n21 edge_n21_n11 edge_n11_n01 edge_n01_extn1"/>
+    <route id="route_ns_2" edges="edge_extn2_n02 edge_n02_n12 edge_n12_n22 edge_n22_exts2"/>
+    <route id="route_sn_2" edges="edge_exts2_n22 edge_n22_n12 edge_n12_n02 edge_n02_extn2"/>
+
+    <!-- East-west through routes -->
+    <route id="route_we_0" edges="edge_extw0_n00 edge_n00_n01 edge_n01_n02 edge_n02_exte0"/>
+    <route id="route_ew_0" edges="edge_exte0_n02 edge_n02_n01 edge_n01_n00 edge_n00_extw0"/>
+    <route id="route_we_1" edges="edge_extw1_n10 edge_n10_n11 edge_n11_n12 edge_n12_exte1"/>
+    <route id="route_ew_1" edges="edge_exte1_n12 edge_n12_n11 edge_n11_n10 edge_n10_extw1"/>
+    <route id="route_we_2" edges="edge_extw2_n20 edge_n20_n21 edge_n21_n22 edge_n22_exte2"/>
+    <route id="route_ew_2" edges="edge_exte2_n22 edge_n22_n21 edge_n21_n20 edge_n20_extw2"/>
+
+    <!-- Turning routes -->
+    <route id="route_turn_ne" edges="edge_extn0_n00 edge_n00_n01 edge_n01_n11 edge_n11_n21 edge_n21_exts1"/>
+    <route id="route_turn_nw" edges="edge_extn2_n02 edge_n02_n01 edge_n01_n00 edge_n00_n10 edge_n10_extw1"/>
+    <route id="route_turn_se" edges="edge_exts0_n20 edge_n20_n21 edge_n21_n11 edge_n11_n12 edge_n12_exte1"/>
+    <route id="route_turn_sw" edges="edge_exts2_n22 edge_n22_n21 edge_n21_n20 edge_n20_n10 edge_n10_extw1"/>
+
+    <!-- Flow definitions -->
+    <!-- North-south through flows -->
+    <flow id="flow_ns_0" type="car" route="route_ns_0" begin="0" end="3600"
+          vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <flow id="flow_sn_0" type="car" route="route_sn_0" begin="0" end="3600"
+          vehsPerHour="400" departLane="best" departSpeed="max"/>
+    <flow id="flow_ns_1" type="car" route="route_ns_1" begin="0" end="3600"
+          vehsPerHour="350" departLane="best" departSpeed="max"/>
+    <flow id="flow_sn_1" type="car" route="route_sn_1" begin="0" end="3600"
+          vehsPerHour="350" departLane="best" departSpeed="max"/>
+    <flow id="flow_ns_2" type="car" route="route_ns_2" begin="0" end="3600"
+          vehsPerHour="300" departLane="best" departSpeed="max"/>
+    <flow id="flow_sn_2" type="car" route="route_sn_2" begin="0" end="3600"
+          vehsPerHour="300" departLane="best" departSpeed="max"/>
+
+    <!-- East-west through flows -->
+    <flow id="flow_we_0" type="car" route="route_we_0" begin="0" end="3600"
+          vehsPerHour="380" departLane="best" departSpeed="max"/>
+    <flow id="flow_ew_0" type="car" route="route_ew_0" begin="0" end="3600"
+          vehsPerHour="380" departLane="best" departSpeed="max"/>
+    <flow id="flow_we_1" type="car" route="route_we_1" begin="0" end="3600"
+          vehsPerHour="320" departLane="best" departSpeed="max"/>
+    <flow id="flow_ew_1" type="car" route="route_ew_1" begin="0" end="3600"
+          vehsPerHour="320" departLane="best" departSpeed="max"/>
+    <flow id="flow_we_2" type="car" route="route_we_2" begin="0" end="3600"
+          vehsPerHour="280" departLane="best" departSpeed="max"/>
+    <flow id="flow_ew_2" type="car" route="route_ew_2" begin="0" end="3600"
+          vehsPerHour="280" departLane="best" departSpeed="max"/>
+
+    <!-- Turning flows -->
+    <flow id="flow_turn_1" type="car" route="route_turn_ne" begin="0" end="3600"
+          vehsPerHour="100" departLane="best" departSpeed="max"/>
+    <flow id="flow_turn_2" type="car" route="route_turn_nw" begin="0" end="3600"
+          vehsPerHour="80" departLane="best" departSpeed="max"/>
+    <flow id="flow_turn_3" type="car" route="route_turn_se" begin="0" end="3600"
+          vehsPerHour="90" departLane="best" departSpeed="max"/>
+    <flow id="flow_turn_4" type="car" route="route_turn_sw" begin="0" end="3600"
+          vehsPerHour="70" departLane="best" departSpeed="max"/>
+
+    <!-- Bus flows -->
+    <flow id="flow_bus_ns" type="bus" route="route_ns_1" begin="0" end="3600"
+          vehsPerHour="60" departLane="best" departSpeed="max"/>
+    <flow id="flow_bus_we" type="bus" route="route_we_1" begin="0" end="3600"
+          vehsPerHour="50" departLane="best" departSpeed="max"/>
+</routes>

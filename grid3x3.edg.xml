@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- Horizontal links (east-west) -->
+    <!-- Row 1 -->
+    <edge id="edge_n00_n01" from="n_0_0" to="n_0_1" type="main_road"/>
+    <edge id="edge_n01_n00" from="n_0_1" to="n_0_0" type="main_road"/>
+    <edge id="edge_n01_n02" from="n_0_1" to="n_0_2" type="main_road"/>
+    <edge id="edge_n02_n01" from="n_0_2" to="n_0_1" type="main_road"/>
+
+    <!-- Row 2 -->
+    <edge id="edge_n10_n11" from="n_1_0" to="n_1_1" type="main_road"/>
+    <edge id="edge_n11_n10" from="n_1_1" to="n_1_0" type="main_road"/>
+    <edge id="edge_n11_n12" from="n_1_1" to="n_1_2" type="main_road"/>
+    <edge id="edge_n12_n11" from="n_1_2" to="n_1_1" type="main_road"/>
+
+    <!-- Row 3 -->
+    <edge id="edge_n20_n21" from="n_2_0" to="n_2_1" type="main_road"/>
+    <edge id="edge_n21_n20" from="n_2_1" to="n_2_0" type="main_road"/>
+    <edge id="edge_n21_n22" from="n_2_1" to="n_2_2" type="main_road"/>
+    <edge id="edge_n22_n21" from="n_2_2" to="n_2_1" type="main_road"/>
+
+    <!-- Vertical links (north-south) -->
+    <!-- Column 1 -->
+    <edge id="edge_n00_n10" from="n_0_0" to="n_1_0" type="main_road"/>
+    <edge id="edge_n10_n00" from="n_1_0" to="n_0_0" type="main_road"/>
+    <edge id="edge_n10_n20" from="n_1_0" to="n_2_0" type="main_road"/>
+    <edge id="edge_n20_n10" from="n_2_0" to="n_1_0" type="main_road"/>
+
+    <!-- Column 2 -->
+    <edge id="edge_n01_n11" from="n_0_1" to="n_1_1" type="main_road"/>
+    <edge id="edge_n11_n01" from="n_1_1" to="n_0_1" type="main_road"/>
+    <edge id="edge_n11_n21" from="n_1_1" to="n_2_1" type="main_road"/>
+    <edge id="edge_n21_n11" from="n_2_1" to="n_1_1" type="main_road"/>
+
+    <!-- Column 3 -->
+    <edge id="edge_n02_n12" from="n_0_2" to="n_1_2" type="main_road"/>
+    <edge id="edge_n12_n02" from="n_1_2" to="n_0_2" type="main_road"/>
+    <edge id="edge_n12_n22" from="n_1_2" to="n_2_2" type="main_road"/>
+    <edge id="edge_n22_n12" from="n_2_2" to="n_1_2" type="main_road"/>
+
+    <!-- External links (boundary to intersection) -->
+    <!-- North boundary -->
+    <edge id="edge_extn0_n00" from="ext_n0" to="n_0_0" type="main_road"/>
+    <edge id="edge_n00_extn0" from="n_0_0" to="ext_n0" type="main_road"/>
+    <edge id="edge_extn1_n01" from="ext_n1" to="n_0_1" type="main_road"/>
+    <edge id="edge_n01_extn1" from="n_0_1" to="ext_n1" type="main_road"/>
+    <edge id="edge_extn2_n02" from="ext_n2" to="n_0_2" type="main_road"/>
+    <edge id="edge_n02_extn2" from="n_0_2" to="ext_n2" type="main_road"/>
+
+    <!-- South boundary -->
+    <edge id="edge_exts0_n20" from="ext_s0" to="n_2_0" type="main_road"/>
+    <edge id="edge_n20_exts0" from="n_2_0" to="ext_s0" type="main_road"/>
+    <edge id="edge_exts1_n21" from="ext_s1" to="n_2_1" type="main_road"/>
+    <edge id="edge_n21_exts1" from="n_2_1" to="ext_s1" type="main_road"/>
+    <edge id="edge_exts2_n22" from="ext_s2" to="n_2_2" type="main_road"/>
+    <edge id="edge_n22_exts2" from="n_2_2" to="ext_s2" type="main_road"/>
+
+    <!-- West boundary -->
+    <edge id="edge_extw0_n00" from="ext_w0" to="n_0_0" type="main_road"/>
+    <edge id="edge_n00_extw0" from="n_0_0" to="ext_w0" type="main_road"/>
+    <edge id="edge_extw1_n10" from="ext_w1" to="n_1_0" type="main_road"/>
+    <edge id="edge_n10_extw1" from="n_1_0" to="ext_w1" type="main_road"/>
+    <edge id="edge_extw2_n20" from="ext_w2" to="n_2_0" type="main_road"/>
+    <edge id="edge_n20_extw2" from="n_2_0" to="ext_w2" type="main_road"/>
+
+    <!-- East boundary -->
+    <edge id="edge_exte0_n02" from="ext_e0" to="n_0_2" type="main_road"/>
+    <edge id="edge_n02_exte0" from="n_0_2" to="ext_e0" type="main_road"/>
+    <edge id="edge_exte1_n12" from="ext_e1" to="n_1_2" type="main_road"/>
+    <edge id="edge_n12_exte1" from="n_1_2" to="ext_e1" type="main_road"/>
+    <edge id="edge_exte2_n22" from="ext_e2" to="n_2_2" type="main_road"/>
+    <edge id="edge_n22_exte2" from="n_2_2" to="ext_e2" type="main_road"/>
+</edges>

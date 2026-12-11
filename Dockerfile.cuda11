@@ -1,0 +1,40 @@
+FROM pytorch/pytorch:2.1.2-cuda11.8-cudnn8-runtime
+
+LABEL maintainer="anonymous"
+LABEL description="SUMO 3x3 MARL formal experiments on Taiji V100 (CUDA 11.8 for legacy drivers)"
+
+# taijirun launcher needs unzip/zip/ssh to unpack the task package
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    unzip zip openssh-server openssh-client \
+    && rm -rf /var/lib/apt/lists/*
+
+# SUMO binaries link against X11/GL even in headless mode
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libx11-6 libxext6 libsm6 libice6 libgl1 libglib2.0-0 libfontconfig1 \
+    libxrender1 libatomic1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# numpy must stay <2 for torch 2.1 compatibility
+RUN python -m pip install --no-cache-dir \
+    eclipse-sumo \
+    "numpy>=1.24,<2.0" \
+    "pandas>=1.4,<2.1" \
+    "scipy>=1.8" \
+    "scikit-learn>=1.1" \
+    "matplotlib>=3.5" \
+    "tensorboard>=2.10" \
+    "tqdm>=4.64" \
+    traci==1.27.0 \
+    "protobuf<4"
+
+# sshd wrapper: /run is tmpfs so the privsep dir must be created (and
+# permission-fixed) at every sshd invocation, not at build time
+RUN mv /usr/sbin/sshd /usr/sbin/sshd.real \
+    && printf '#!/bin/bash\nmkdir -p /run/sshd\nchmod 755 /run/sshd\nchown root:root /run/sshd\nexec /usr/sbin/sshd.real "$@"\n' \
+       > /usr/sbin/sshd \
+    && chmod +x /usr/sbin/sshd
+
+ENV PYTHONUNBUFFERED=1
+ENV MPLBACKEND=Agg
+WORKDIR /workspace
+CMD ["/bin/bash"]

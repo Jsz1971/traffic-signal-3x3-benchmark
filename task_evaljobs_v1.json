@@ -1,0 +1,13 @@
+{
+  "task_flag": "traffic3x3_evaljobs_v1_20260906_v100",
+  "readable_name": "Traffic 3x3 eval jobs v1 (Max-Pressure + generalization + burst trace)",
+  "business_flag": "AI4LSLab_KEMO_V100",
+  "template_flag": "kubeflow_job_learning",
+  "image_full_name": "mirrors.tencent.com/lzx_dockerfile/traffic3x3:cuda118_v5",
+  "host_num": 1,
+  "host_gpu_num": 2,
+  "GPUName": "V100",
+  "quota_type": "public",
+  "model_source": "local_upload",
+  "model_local_file_path": "/root/taiji_traffic_3x3_a100/evaljobs_v1"
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Experiment outputs
+logs_3x3/
+checkpoints_3x3/
+evaluation_results/
+comparison_plots/
+results/
+summary/
+figures/
+*.log
+*.pth
+*.csv.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
