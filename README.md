@@ -143,10 +143,14 @@ python t2_figures.py --data ../evaljobs --summary summary --out figures
 If you use this benchmark, please cite the paper:
 
 ```bibtex
-@article{valueassisted2026,
-  title  = {Stacking Without Attribution: Reliability Risks of Value-Assisted MAPPO for Traffic Signal Control},
-  author = {Anonymous},
-  year   = {2026},
+@article{zhao2026stacking,
+  title     = {Stacking Without Attribution: Reliability Risks of
+               Value-Assisted {MAPPO} for Traffic Signal Control},
+  author    = {Zhao, Liang and Tian, Zhuangzhuang and Hawbani, Ammar and
+               Liu, Ping and Zhao, Yongmao and Bi, Yuanguo},
+  journal   = {IEEE Transactions on Vehicular Technology},
+  year      = {2026},
+  note      = {Manuscript in preparation},
 }
 ```
 
