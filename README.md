@@ -1,6 +1,6 @@
 # Traffic Signal Control on a 3×3 Grid: A Reproducible MARL Benchmark
 
-Code for the paper **"Does Value Assistance Help MAPPO in Traffic Signal Control?"**
+Code for the paper **"Stacking Without Attribution: Reliability Risks of Value-Assisted MAPPO for Traffic Signal Control"**
 
 A fully instrumented benchmark for multi-agent reinforcement learning (MARL) in
 urban traffic signal control (TSC), built on SUMO. It bundles seven learned
