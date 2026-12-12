@@ -114,7 +114,7 @@ python t2_figures.py --data ../evaljobs --summary summary --out figures
 ## Key findings
 
 1. **MAPPO wins every scenario** and is the only method whose cross-scenario
-   transfer penalty is mild (~18%).
+   transfer penalty is mild (~19%).
 2. **The auxiliary DQN value head contributes nothing** (removing it exactly
    recovers MAPPO on medium demand, p = 0.86) while destabilising training
    through gradient interference (20× actor loss, runaway seeds).
@@ -144,7 +144,7 @@ If you use this benchmark, please cite the paper:
 
 ```bibtex
 @article{valueassisted2026,
-  title  = {Does Value Assistance Help MAPPO in Traffic Signal Control?},
+  title  = {Stacking Without Attribution: Reliability Risks of Value-Assisted MAPPO for Traffic Signal Control},
   author = {Anonymous},
   year   = {2026},
 }
