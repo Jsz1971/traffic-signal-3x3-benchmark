@@ -146,8 +146,7 @@ If you use this benchmark, please cite the paper:
 @article{zhao2026stacking,
   title     = {Stacking Without Attribution: Reliability Risks of
                Value-Assisted {MAPPO} for Traffic Signal Control},
-  author    = {Zhao, Liang and Tian, Zhuangzhuang and Hawbani, Ammar and
-               Liu, Ping and Zhao, Yongmao and Bi, Yuanguo},
+  author    = {Liang Zhao and Zhuangzhuang Tian and Ammar Hawbani and Ping Liu and Yongmao Zhao and Yuanguo Bi},
   journal   = {IEEE Transactions on Vehicular Technology},
   year      = {2026},
   note      = {Manuscript in preparation},
